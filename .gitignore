@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Hasil generate lokal di root skill (contoh jester di Model/3D/examples/output/jester/ tetap ter-commit)
+/output/
+Model/3D/output/
+
+# Sistem / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

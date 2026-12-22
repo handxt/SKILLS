@@ -1,0 +1,51 @@
+{
+ "units": "meter",
+ "up_axis": "Y",
+ "forward": "+Z",
+ "default_style": "stylized",
+ "default_formats": [
+  "glb"
+ ],
+ "render_iterations_min": 2,
+ "height_m": {
+  "chibi": 1.3,
+  "anak": 1.3,
+  "dewasa": 1.75,
+  "raksasa": 3.0
+ },
+ "heads_tall": {
+  "chibi": [
+   2,
+   3.5
+  ],
+  "kartun": [
+   4,
+   5.5
+  ],
+  "realistis": [
+   7,
+   8
+  ],
+  "heroik": [
+   8,
+   9
+  ]
+ },
+ "triangle_budget": {
+  "mobile": 10000,
+  "prop": 2000,
+  "pc_game": 30000,
+  "render": 200000
+ },
+ "resolution_m": {
+  "blockout": 0.02,
+  "body": 0.01,
+  "face": 0.0045
+ },
+ "smooth_blend_k": {
+  "tajam": 0,
+  "sambungan_halus": 0.015,
+  "organik": 0.04,
+  "lumer": 0.07
+ }
+}
