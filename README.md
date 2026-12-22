@@ -1,91 +1,69 @@
 <div align="center">
 
-# ◆ SKILLS ◆
+# S K I L L S
 
-### Kumpulan skill AI — rapi, modular, siap pakai
-
-Skill untuk membuat aset & sistem game dari deskripsi atau foto referensi:
-model 3D game-ready lengkap dengan rig dan animasi, dan (segera) motion.
+### *A library of agent skills.*
 
 <br/>
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-![Output](https://img.shields.io/badge/Output-GLB%20·%20OBJ%20·%20FBX-lightgrey?style=flat-square)
+est. MMXXVI — collected, catalogued & shelved by<br/>
+<a href="https://github.com/handxt">handxt</a>
 
 </div>
 
 ---
 
-## 📦 Isi Repo
+## The Argument
 
-| Jalur | Skill | Status |
-|---|---|---|
-| [`Model/3D`](Model/3D/README.md) | **3D Model** — karakter modular, tangan berjari, rig T/A-pose, root motion, animasi, export GLB/OBJ/FBX/USD | ✅ Tersedia |
-| `Motion/` | Motion / animasi | 🔲 Segera |
+Most agent skills today live as scattered prompts — a gist here, a folder
+there, no shelf, no catalogue, no date, no owner. They cannot be found,
+compared, cited, or trusted, and so they are reinvented instead of reused.
 
-## ◆ Model / 3D — Sorotan
+**This repository argues the opposite: a skill deserves the same care as a
+book in a library.** Give it a call mark. Shelve it by discipline. Write its
+catalogue card. State what it contains and what it does not. License it
+plainly. Then let the next reader — human or agent — find it, judge it, and
+build on it without starting from zero.
 
-- **Anti-gepeng** — kedalaman Z dihitung dari tabel proporsi anatomi, bukan ditebak dari foto depan.
-- **Tangan anatomis** — 5 jari, 3 ruas, lengkap dengan tulang jari (`m.hand()`).
-- **Bind pose bebas** — T-pose / A-pose dihormati; rig yang menyesuaikan, bukan modelnya.
-- **Root motion** — walk/run bergerak maju tanpa meluncur, kaki tetap di lantai.
-- **Modular** — badan, rambut, pakaian, sepatu, dan tangan sebagai part terpisah yang bisa ganti-pasang.
-- **Gerbang QA wajib** — `audit()`, close-up tangan, render animasi, `check_motion()` sebelum export.
+Three principles govern every shelf in this collection:
 
-## ▶ Mulai Cepat
-
-```bash
-# masuk ke skill 3D
-cd Model/3D
-
-# kebutuhan: Python 3.9+ dan numpy (Blender 4.x hanya untuk FBX/USD)
-pip install numpy
-
-# contoh lengkap: karakter modular + rig + animasi (± 2 menit)
-python examples/character.py output
-```
-
-Contoh hasil jadi ada di [`Model/3D/examples/output/jester/`](Model/3D/examples/output/jester/)
-(`jester_mobile.glb`, `jester_modular.glb`, `jester_texture.png`).
-
-## 🗂 Struktur
-
-```text
-SKILLS/
-├── README.md                     ← kamu di sini
-├── LICENSE                       ← MIT
-├── Model/
-│   └── 3D/                       ← skill 3D Model (name: 3d-model)
-│       ├── SKILL.md              ← instruksi utama skill
-│       ├── IMPORTANT.md          ← 4 gerbang wajib (A–D)
-│       ├── SYSTEM_PROMPT.md
-│       ├── config/ materials/
-│       ├── references/           ← proportions, hands, rig, QA, export, dll.
-│       ├── scripts/              ← mesh3d, humanoid, hands, rig, blender_convert
-│       └── examples/             ← character.py + output/jester
-└── Motion/                       ← segera
-```
-
-## ◆ Cara Pakai Skill-nya
-
-1. Baca [`Model/3D/SKILL.md`](Model/3D/SKILL.md) dan wajib [`Model/3D/IMPORTANT.md`](Model/3D/IMPORTANT.md).
-2. Salin [`Model/3D/examples/character.py`](Model/3D/examples/character.py), ubah angkanya — jangan mulai dari nol.
-3. Render, kritik, perbaiki (minimal 2 putaran), lalu `validate()` → `export()`.
-
-Contoh permintaan:
-
-> “Buatkan karakter jester dari foto ini, T-pose, bisa jalan dan lari.”
+> **I.** Shelved by discipline — by *Model*, by *Motion* — never dumped at random.
 >
-> “Buatkan ksatria chibi, armor bisa dilepas, 2 model rambut, animasi idle dan attack.”
-
-## ⚖ Lisensi
-
-[MIT](LICENSE) — bebas dipakai, disalin, diubah, dan disebarluaskan, termasuk untuk komersial.
-Tetap cantumkan nama `handxt` pada salinan yang signifikan.
+> **II.** Every holding stands alone — self-contained, documented, and complete in its own folder.
+>
+> **III.** Catalogued, not accumulated — if it is in this repo, it is entered in the index below.
 
 ---
 
+## Catalogue
+
+| № | Call mark | Title | Subject | Status |
+|--:|:----------|:------|:--------|:-------|
+| 001 | `Model/3D` | [**Generative 3D Modelling**](Model/3D/README.md) | Game-ready 3D assets — modular characters, rigs, animation, GLB/FBX export | On the shelf |
+| 002 | `Motion` | Motion | Movement & animation studies | In acquisition |
+
+*New holdings are added as new rows in this table — nothing enters the
+commons uncatalogued.*
+
+---
+
+## How This Library Is Read
+
+Open a call mark and you open its holding: the folder is the book, its
+`README.md` is the catalogue card, and everything the skill needs —
+instructions, references, scripts, examples — is bound inside the same cover.
+To borrow a holding, follow its card back to the shelf above, not the other
+way round.
+
+---
+
+## Colophon
+
+Set in Markdown, bound in Git, and released under the
+[MIT License](LICENSE) — free to read, copy, and build upon, with the
+librarian's name kept on the title page.
+
 <div align="center">
-<sub>dibuat oleh <a href="https://github.com/handxt">handxt</a> · SKILLS / Model / 3D</sub>
+<br/>
+<sub>SKILLS · handxt · MMXXVI</sub>
 </div>
