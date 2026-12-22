@@ -1,0 +1,286 @@
+# Blender 4.5.0 MTL File: 'None'
+# www.blender.org
+
+newmtl bark
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.900000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/bark_color.jpg
+map_Bump -bm 1.000000 textures/bark_normal.jpg
+
+newmtl bone
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.900000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/bone_color.jpg
+map_Bump -bm 1.000000 textures/bone_normal.jpg
+
+newmtl cloth
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.900000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/cloth_color.jpg
+map_Bump -bm 1.000000 textures/cloth_normal.jpg
+
+newmtl cobble
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.900000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/cobble_color.jpg
+map_Bump -bm 1.000000 textures/cobble_normal.jpg
+
+newmtl crystal
+Kd 0.450000 0.120000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 1.800000 0.480000 4.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.300000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl flame
+Kd 1.000000 0.360000 0.040000
+Ks 0.500000 0.500000 0.500000
+Ke 14.000000 5.040000 0.560000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.300000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl iron
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.500000
+Pm 0.800000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/iron_color.jpg
+map_Bump -bm 1.000000 textures/iron_normal.jpg
+
+newmtl plaster
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.900000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/plaster_color.jpg
+map_Bump -bm 1.000000 textures/plaster_normal.jpg
+
+newmtl portal
+Kd 0.080000 1.000000 0.250000
+Ks 0.500000 0.500000 0.500000
+Ke 0.160000 2.000000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.300000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl rock
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.900000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/rock_color.jpg
+map_Bump -bm 1.000000 textures/rock_normal.jpg
+
+newmtl slate
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.650000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/slate_color.jpg
+map_Bump -bm 1.000000 textures/slate_normal.jpg
+
+newmtl slate_red
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.680000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/slate_red_color.jpg
+map_Bump -bm 1.000000 textures/slate_red_normal.jpg
+
+newmtl stone_trim
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.900000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/rock_color.jpg
+map_Bump -bm 1.000000 textures/rock_normal.jpg
+
+newmtl stone_wall
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.900000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/stone_wall_color.jpg
+map_Bump -bm 1.000000 textures/stone_wall_normal.jpg
+
+newmtl void
+Kd 0.004000 0.003000 0.003000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 1.000000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl window
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.300000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/window_color.jpg
+map_Ke textures/window_color.jpg
+map_Bump -bm 1.000000 textures/window_normal.jpg
+
+newmtl wood_beam
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.750000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/wood_beam_color.jpg
+map_Bump -bm 1.000000 textures/wood_beam_normal.jpg
+
+newmtl wood_plank
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.720000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/wood_plank_color.jpg
+map_Bump -bm 1.000000 textures/wood_plank_normal.jpg

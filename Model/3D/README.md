@@ -40,7 +40,7 @@ subject is written inside the holding itself.
 | `config/` · `materials/` | Units, budgets, styles, and the material palette |
 | `references/` | Proportions, hands, rig & animation, art direction, modular parts, export formats, QA |
 | `scripts/` | `mesh3d`, `humanoid`, `hands`, `rig`, `blender_convert` |
-| `examples/` | A complete worked example, with specimen output — `output/jester/` (`*.glb`, texture) |
+| `examples/` | A complete worked example (`character.py`), with specimen output — `output/rumah_dungeon/` (OBJ + MTL + PBR textures). A whole dungeon house built on only **17,003 triangles** in total: remarkably light for a house of this detail, carried instead by 18 materials and colour/normal texture pairs |
 
 ---
 

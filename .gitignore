@@ -4,7 +4,7 @@ __pycache__/
 .venv/
 venv/
 
-# Hasil generate lokal di root skill (contoh jester di Model/3D/examples/output/jester/ tetap ter-commit)
+# Hasil generate lokal di root skill (specimen di Model/3D/examples/output/rumah_dungeon/ tetap ter-commit)
 /output/
 Model/3D/output/
 
