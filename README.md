@@ -40,7 +40,7 @@ Three principles govern every shelf in this collection:
 | № | Call mark | Title | Subject | Status |
 |--:|:----------|:------|:--------|:-------|
 | 001 | `Model/3D` | [**Generative 3D Modelling**](Model/3D/README.md) | Game-ready 3D assets — modular characters, rigs, animation, GLB/FBX export | On the shelf |
-| 002 | `Motion` | Motion | Movement & animation studies | In acquisition |
+| 002 | `Motion/Minecraft` | [**Minecraft Cinematic Studio**](Motion/Minecraft/README.md) | Minecraft 3D cinematics & animation — scene authoring, GPU render bundles (1080p60), full vanilla asset library | On the shelf |
 
 *New holdings are added as new rows in this table — nothing enters the
 commons uncatalogued.*

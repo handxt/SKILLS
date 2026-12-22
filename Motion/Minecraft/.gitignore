@@ -1,0 +1,21 @@
+*.log
+
+# This repository is PRIVATE (owner use only, read by AI as a skill/knowledge base):
+# Vanilla Minecraft textures/models in Assets/ are intentionally tracked here.
+# NEVER make this repo public without removing vanilla assets first — see LICENSE-MOJANG.md.
+# Regenerate locally from your Minecraft jar: Setting\tools\extract_vanilla.ps1
+
+# Legacy Colab bundle path
+Render/studio_bundle.zip
+
+# Generated work outputs (renders, frames, scene exports, deliverable zips — do not push)
+Output/**/*.mp4
+Output/**/*.png
+Output/**/*.zip
+Output/exports/*.json
+
+# Misc
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

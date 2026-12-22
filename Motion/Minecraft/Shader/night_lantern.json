@@ -1,0 +1,63 @@
+{
+  "format": "studio-shader",
+  "version": 1,
+  "name": "night_lantern",
+  "description": "Night & Lantern style: deep night sky, cool moonlight, strong warm bloom on emissive blocks (glowstone/lantern), crisp visibility with zero fog.",
+  "sky": {
+    "zenith": [0.02, 0.04, 0.12],
+    "horizon": [0.09, 0.14, 0.30],
+    "sun_glow": [0.58, 0.68, 0.92],
+    "sun_glow_power": 28.0,
+    "sun_glow_intensity": 0.30,
+    "sun_disc": 0.9986
+  },
+  "lighting": {
+    "sun_tint": [0.58, 0.70, 1.02],
+    "sun_boost": 0.68,
+    "shadow_tint": [0.68, 0.76, 1.02],
+    "ambient_boost": 0.78,
+    "hemi_sky_boost": 0.22,
+    "emissive_boost": 2.2,
+    "emissive_tint": [1.0, 0.96, 0.92]
+  },
+  "wind": {
+    "enabled": true,
+    "speed": 1.5,
+    "foliage_amp": 0.028,
+    "plant_amp": 0.04,
+    "water_amp": 0.016
+  },
+  "water": {
+    "tint": [0.05, 0.16, 0.30],
+    "alpha": 0.76,
+    "fresnel_power": 3.4,
+    "fresnel_strength": 0.70,
+    "specular_strength": 0.75,
+    "specular_power": 64.0,
+    "ripple_scale": 2.4,
+    "ripple_speed": 1.5,
+    "ripple_strength": 0.12
+  },
+  "car_paint": {
+    "reflectivity": 0.64,
+    "fresnel_power": 4.0,
+    "specular_strength": 1.20,
+    "specular_power": 80.0,
+    "clearcoat_tint": [0.85, 0.92, 1.0]
+  },
+  "atmosphere": {
+    "fog_start": 120.0,
+    "fog_end": 220.0,
+    "fog_density": 0.0
+  },
+  "post": {
+    "tone_map": "aces",
+    "exposure": 1.24,
+    "saturation": 1.12,
+    "contrast": 1.08,
+    "bloom_threshold": 0.72,
+    "bloom_strength": 0.38,
+    "bloom_radius": 8,
+    "vignette": 0.20
+  }
+}
